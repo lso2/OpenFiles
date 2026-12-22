@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- OpenFiles.entitlements: entitlements for the Developer ID release that scripts/release.sh signs with the Hardened Runtime. -->
+<!-- Apple Events to Finder, for Use OpenFiles for All Folders, need this entitlement under the Hardened Runtime. -->
+<!-- Notes: docs/notes/app/Resources/OpenFiles.entitlements.md -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>com.apple.security.automation.apple-events</key>
+    <true/>
+</dict>
+</plist>

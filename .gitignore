@@ -1,0 +1,7 @@
+# Build products and Xcode's package settings
+.build/
+.swiftpm/
+OpenFiles.app/
+
+# Finder folder settings
+.DS_Store
